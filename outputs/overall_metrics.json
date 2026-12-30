@@ -1,0 +1,15 @@
+{
+  "total_cleaned_responses": 10000,
+  "valid_recommendation_responses": 9945,
+  "promoters": 4456,
+  "passives": 3454,
+  "detractors": 2035,
+  "promoter_pct": 44.80643539467069,
+  "passive_pct": 34.73102061337355,
+  "detractor_pct": 20.462543991955755,
+  "nps": 24.343891402714934,
+  "valid_overall_satisfaction_responses": 9927,
+  "satisfied_responses": 6565,
+  "csat_pct": 66.13276921527148,
+  "average_overall_satisfaction": 3.865417548101138
+}

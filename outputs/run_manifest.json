@@ -1,0 +1,25 @@
+{
+  "input_file": "/content/retailhigh_project/data/input/retailhigh_survey_raw.csv",
+  "output_directory": "/content/retailhigh_project/outputs",
+  "raw_rows": 10030,
+  "clean_rows": 10000,
+  "data_origin": "synthetic",
+  "nps": 24.343891402714934,
+  "csat_pct": 66.13276921527148,
+  "charts_created": [
+    "01_overall_satisfaction.png",
+    "02_store_csat_nps.png",
+    "03_dimension_averages.png",
+    "04_correlation_heatmap.png",
+    "05_feedback_themes.png",
+    "06_feedback_sentiment.png",
+    "07_visit_frequency.png",
+    "08_age_distribution.png",
+    "09_nps_mix_donut.png",
+    "10_likert_boxplots.png",
+    "11_store_sentiment_stacked.png",
+    "12_recommendation_histogram.png",
+    "13_visit_frequency_donut.png",
+    "14_gender_distribution.png"
+  ]
+}

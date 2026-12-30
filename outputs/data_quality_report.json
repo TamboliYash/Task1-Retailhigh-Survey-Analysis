@@ -1,0 +1,32 @@
+{
+  "raw_rows": 10030,
+  "clean_rows": 10000,
+  "duplicate_response_ids_removed": 30,
+  "invalid_values_set_missing": {
+    "customer_age": 8,
+    "recommendation_score": 5,
+    "product_quality": 3,
+    "product_variety": 3,
+    "pricing_satisfaction": 3,
+    "staff_behaviour": 3,
+    "checkout_speed": 3,
+    "store_cleanliness": 3,
+    "overall_satisfaction": 3
+  },
+  "age_iqr_outliers_flagged_not_removed": 21,
+  "missing_values_after_cleaning": {
+    "response_date": 3,
+    "customer_age": 53,
+    "gender": 35,
+    "product_quality": 58,
+    "product_variety": 3,
+    "pricing_satisfaction": 68,
+    "staff_behaviour": 3,
+    "checkout_speed": 3,
+    "store_cleanliness": 3,
+    "overall_satisfaction": 73,
+    "recommendation_score": 55,
+    "customer_feedback": 45
+  },
+  "unique_response_ids": 10000
+}

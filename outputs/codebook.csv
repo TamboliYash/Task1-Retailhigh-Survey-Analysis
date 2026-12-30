@@ -1,0 +1,17 @@
+column_name,description,data_type,valid_values_or_codes,cleaning_rule
+response_id,Unique response identifier,Text,Unique ID such as RH-000001,Not applicable
+response_date,Date the survey response was recorded,Date,YYYY-MM-DD,Invalid dates become missing
+store_id,Supermarket branch identifier,Category,RH01-RH06 in the synthetic example,Trimmed and standardised to uppercase
+customer_age,Customer age in years,Integer / nullable numeric,18-100 accepted,Outside 18-100 becomes missing
+gender,Self-reported gender category,Category,Male; Female; Non-binary; Other; Prefer not to say,Text categories standardised
+visit_frequency,How often the customer visits,Category,Daily; Weekly; Monthly; First-time,Text categories standardised
+product_quality,Product Quality satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+product_variety,Product Variety satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+pricing_satisfaction,Pricing Satisfaction satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+staff_behaviour,Staff Behaviour satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+checkout_speed,Checkout Speed satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+store_cleanliness,Store Cleanliness satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+overall_satisfaction,Overall Satisfaction satisfaction rating,Ordinal numeric,1=Very dissatisfied; 2=Dissatisfied; 3=Neither; 4=Satisfied; 5=Very satisfied,Only values 1-5 accepted; invalid values become missing
+recommendation_score,Likelihood to recommend the store,Integer / nullable numeric,0-10; 0=Not at all likely; 10=Extremely likely,Only values 0-10 accepted
+customer_feedback,Open-ended customer comment,Text,Free text,Whitespace normalised; missing comments retained as missing
+data_origin,Provenance label for the row,Category,synthetic or provided_input,Marks whether data is synthetic or externally supplied

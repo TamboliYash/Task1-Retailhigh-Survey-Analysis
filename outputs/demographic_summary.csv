@@ -1,0 +1,11 @@
+group,category,count,value
+Customer age,Median,9947,38.0
+gender,Male,4902,49.02
+gender,Female,4585,45.85
+gender,Prefer not to say,278,2.78
+gender,Non-binary,200,2.0
+gender,Missing,35,0.35000000000000003
+visit_frequency,Weekly,5217,52.17
+visit_frequency,Monthly,2618,26.179999999999996
+visit_frequency,Daily,1261,12.61
+visit_frequency,First-time,904,9.04
